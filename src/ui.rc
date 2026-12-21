@@ -1,0 +1,17 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "ui_resource.h"
+
+203 RCDATA "third_party/nlohmann-json-LICENSE.txt"
+
+IDD_ADD_SOURCE DIALOGEX 0, 0, 305, 101
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Добавить источник"
+FONT 9, "Segoe UI"
+BEGIN
+    LTEXT "Публичная ссылка на папку Яндекс Диска", -1, 9, 9, 285, 12
+    EDITTEXT IDC_SOURCE_URL, 9, 24, 287, 15, ES_AUTOHSCROLL
+    LTEXT "", IDC_SOURCE_STATUS, 9, 45, 287, 28
+    DEFPUSHBUTTON "ОК", IDOK, 188, 79, 51, 14
+    PUSHBUTTON "Отмена", IDCANCEL, 245, 79, 51, 14
+END
